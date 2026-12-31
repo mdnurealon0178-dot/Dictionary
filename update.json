@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
+  "versionCode": 6,
+  "versionName": "1.5",
   "parts": [
     "https://raw.githubusercontent.com/mdnurealon0178-dot/dictionary/main/Dictionary.apk.b64.part1",
     "https://raw.githubusercontent.com/mdnurealon0178-dot/dictionary/main/Dictionary.apk.b64.part2",
@@ -8,6 +8,6 @@
     "https://raw.githubusercontent.com/mdnurealon0178-dot/dictionary/main/Dictionary.apk.b64.part4",
     "https://raw.githubusercontent.com/mdnurealon0178-dot/dictionary/main/Dictionary.apk.b64.part5"
   ],
-  "sha256": "e6ec4ecb2dbadfedc8d0851eabf2d95d132d72e9e240550318556ac0c0149083",
-  "notes": "উর্দু ও ফার্সি শব্দের উচ্চারণ ও বানান ঠিক করা হয়েছে"
+  "sha256": "db6a206711e6fd60af1a186c6935e7e0d3815703e0a17114a9c52277d9a8837f",
+  "notes": "উর্দু উচ্চারণের শব্দ ঠিক করা হয়েছে, এখন ছেলের কণ্ঠে শোনা যাবে"
 }
