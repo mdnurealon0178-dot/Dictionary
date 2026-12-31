@@ -1,6 +1,6 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1",
+  "versionCode": 3,
+  "versionName": "1.2",
   "parts": [
     "https://raw.githubusercontent.com/mdnurealon0178-dot/dictionary/main/Dictionary.apk.b64.part1",
     "https://raw.githubusercontent.com/mdnurealon0178-dot/dictionary/main/Dictionary.apk.b64.part2",
@@ -8,6 +8,6 @@
     "https://raw.githubusercontent.com/mdnurealon0178-dot/dictionary/main/Dictionary.apk.b64.part4",
     "https://raw.githubusercontent.com/mdnurealon0178-dot/dictionary/main/Dictionary.apk.b64.part5"
   ],
-  "sha256": "4d9b2a9b2233d10671f2f25b80aeb2b905b127228a6d5fd833c5e985537633ef",
-  "notes": "আপডেট ব্যবস্থা ঠিক করা হয়েছে — এখন থেকে অ্যাপের ভিতর থেকেই নতুন আপডেট আসবে"
+  "sha256": "550ae03cb2f9f9a162c1f2ab95fb4fec7b8c1014424f458cd1a8476ac978232b",
+  "notes": "এক ভাষায় খুঁজলেই বাকি চার ভাষায় অর্থ দেখাবে"
 }
