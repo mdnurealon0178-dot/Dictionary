@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
+  "versionCode": 8,
+  "versionName": "1.7",
   "parts": [
     "https://raw.githubusercontent.com/mdnurealon0178-dot/dictionary/main/Dictionary.apk.b64.part1",
     "https://raw.githubusercontent.com/mdnurealon0178-dot/dictionary/main/Dictionary.apk.b64.part2",
@@ -8,6 +8,6 @@
     "https://raw.githubusercontent.com/mdnurealon0178-dot/dictionary/main/Dictionary.apk.b64.part4",
     "https://raw.githubusercontent.com/mdnurealon0178-dot/dictionary/main/Dictionary.apk.b64.part5"
   ],
-  "sha256": "041dee2cd60fec078016a605f84a54c75644ffa3d117b16a7de1dfa85f068803",
-  "notes": "যে শব্দের অর্থ অফলাইনে আসবে না, সেটা নিজে নিজেই অনলাইন থেকে চলে আসবে আর ফোনে সংরক্ষিত থাকবে"
+  "sha256": "21a5901367896995e02dbc6a3cc06fbd8368fba0ab1705adc62174f2f9ea71ec",
+  "notes": "আরবি উচ্চারণ এখন ছেলের কণ্ঠে শোনা যাবে"
 }
