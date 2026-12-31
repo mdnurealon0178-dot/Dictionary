@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
+  "versionCode": 9,
+  "versionName": "1.8",
   "parts": [
     "https://raw.githubusercontent.com/mdnurealon0178-dot/dictionary/main/Dictionary.apk.b64.part1",
     "https://raw.githubusercontent.com/mdnurealon0178-dot/dictionary/main/Dictionary.apk.b64.part2",
@@ -8,6 +8,6 @@
     "https://raw.githubusercontent.com/mdnurealon0178-dot/dictionary/main/Dictionary.apk.b64.part4",
     "https://raw.githubusercontent.com/mdnurealon0178-dot/dictionary/main/Dictionary.apk.b64.part5"
   ],
-  "sha256": "21a5901367896995e02dbc6a3cc06fbd8368fba0ab1705adc62174f2f9ea71ec",
-  "notes": "আরবি উচ্চারণ এখন ছেলের কণ্ঠে শোনা যাবে"
+  "sha256": "68d430c0aa224dff2cc72b02e9e60fce6e90c2ed440ea1d50e7afef96655f747",
+  "notes": "ছেলের প্রিমিয়াম কণ্ঠ — সুন্দর, স্পষ্ট, বেশি মোটা নয় বেশি চিকনও নয়"
 }
