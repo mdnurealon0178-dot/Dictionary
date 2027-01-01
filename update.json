@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "2.0",
+  "versionCode": 12,
+  "versionName": "2.1",
   "parts": [
     "https://raw.githubusercontent.com/mdnurealon0178-dot/dictionary/main/Dictionary.apk.b64.part1",
     "https://raw.githubusercontent.com/mdnurealon0178-dot/dictionary/main/Dictionary.apk.b64.part2",
@@ -8,6 +8,6 @@
     "https://raw.githubusercontent.com/mdnurealon0178-dot/dictionary/main/Dictionary.apk.b64.part4",
     "https://raw.githubusercontent.com/mdnurealon0178-dot/dictionary/main/Dictionary.apk.b64.part5"
   ],
-  "sha256": "9a3150336f91d2fb7ef341f488ab38efc11c75581d5845d18460be051052612f",
-  "notes": "আরও প্রিমিয়াম ডিজাইন — বোতাম অ্যানিমেশন ও প্রিমিয়াম রং"
+  "sha256": "c493e0eeeb63b3f2ea7f4f29dde33482c330c5fd29f43c66f9ff34456c7a3fc9",
+  "notes": "আরও প্রিমিয়াম ডিজাইন — স্তরযুক্ত কাচের কার্ড, সোনালি অলংকার, লোগো ও স্প্ল্যাশ অ্যানিমেশন"
 }
