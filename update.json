@@ -1,6 +1,6 @@
 {
-  "versionCode": 14,
-  "versionName": "2.3",
+  "versionCode": 15,
+  "versionName": "2.4",
   "parts": [
     "https://raw.githubusercontent.com/mdnurealon0178-dot/dictionary/main/Dictionary.apk.b64.part1",
     "https://raw.githubusercontent.com/mdnurealon0178-dot/dictionary/main/Dictionary.apk.b64.part2",
@@ -8,6 +8,6 @@
     "https://raw.githubusercontent.com/mdnurealon0178-dot/dictionary/main/Dictionary.apk.b64.part4",
     "https://raw.githubusercontent.com/mdnurealon0178-dot/dictionary/main/Dictionary.apk.b64.part5"
   ],
-  "sha256": "388ce3fcd08445bb0ad74e80e948256c5ade26ae8e6388b44431d0ae1bc9ed0c",
-  "notes": "সব ভাষার উচ্চারণ ঠিক করা হয়েছে"
+  "sha256": "f8740955e8e2b5b972e6f0d3b2f7fbb308be99474037aabf94f972de15a4d574",
+  "notes": "বই পড়ার বাটন এসেছে — বই বন্ধ না করেই শব্দের অর্থ দেখুন"
 }
