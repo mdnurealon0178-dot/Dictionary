@@ -1,6 +1,6 @@
 {
-  "versionCode": 18,
-  "versionName": "2.7",
+  "versionCode": 19,
+  "versionName": "2.8",
   "parts": [
     "https://raw.githubusercontent.com/mdnurealon0178-dot/dictionary/main/Dictionary.apk.b64.part1",
     "https://raw.githubusercontent.com/mdnurealon0178-dot/dictionary/main/Dictionary.apk.b64.part2",
@@ -18,6 +18,6 @@
     "https://raw.githubusercontent.com/mdnurealon0178-dot/dictionary/main/Dictionary.apk.b64.part14",
     "https://raw.githubusercontent.com/mdnurealon0178-dot/dictionary/main/Dictionary.apk.b64.part15"
   ],
-  "sha256": "28f78fe44cef2e31a2805e1aeb8e64aecefe19c177714a2ac351367c5b06398d",
-  "notes": "ক্র্যাশ ও শেয়ার ঠিক করা হয়েছে"
+  "sha256": "995b14a1da9b2125d367cd4371500c370d5c7e0cd5336c48bf3b42e00d31ae77",
+  "notes": "সার্চ হ্যাং ও সিলেক্ট করা লেখার অর্থ ঠিক"
 }
