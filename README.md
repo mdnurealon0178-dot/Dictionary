@@ -9,3 +9,5 @@
 
 শব্দের তথ্য: MinhasKamal BengaliDictionary (GPL-3.0), FreeDict/Arabeyes
 (GPL-2.0+), English Wiktionary via kaikki.org (CC BY-SA 4.0)।
+
+সংস্করণ ২.০: আরও প্রিমিয়াম ডিজাইন — বোতামে অ্যানিমেশন, প্রিমিয়াম রং (মিডনাইট নীল, সিলভার ও হালকা সোনালি), প্রতিটি ভাষার নিজস্ব রং, মসৃণ ট্যাব বদল ও কার্ড আসার অ্যানিমেশন।

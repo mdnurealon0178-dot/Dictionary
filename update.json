@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "1.9",
+  "versionCode": 11,
+  "versionName": "2.0",
   "parts": [
     "https://raw.githubusercontent.com/mdnurealon0178-dot/dictionary/main/Dictionary.apk.b64.part1",
     "https://raw.githubusercontent.com/mdnurealon0178-dot/dictionary/main/Dictionary.apk.b64.part2",
@@ -8,6 +8,6 @@
     "https://raw.githubusercontent.com/mdnurealon0178-dot/dictionary/main/Dictionary.apk.b64.part4",
     "https://raw.githubusercontent.com/mdnurealon0178-dot/dictionary/main/Dictionary.apk.b64.part5"
   ],
-  "sha256": "a6272a8421e317d999bdfab5c3e88b728166f0b6a0dc202f9feea774f5a8e037",
-  "notes": "আরবিসহ সব উচ্চারণ ছেলের প্রিমিয়াম কণ্ঠে"
+  "sha256": "9a3150336f91d2fb7ef341f488ab38efc11c75581d5845d18460be051052612f",
+  "notes": "আরও প্রিমিয়াম ডিজাইন — বোতাম অ্যানিমেশন ও প্রিমিয়াম রং"
 }
